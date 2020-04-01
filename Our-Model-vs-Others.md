@@ -2,6 +2,7 @@
 To validate our model we had to modify parameters constantly following the best literature, clinician feedback and most recently using local cases. 
 
 |Model|Date|Group|Method|Peak Days|Peak Cases|Peak Admissions|Peak Census|Source|
+|---|---|---|---|---|---|---|---|---|
 
 ## Cuomo's Model (Mckinsey) 4/1/20 vs Our Model
 
