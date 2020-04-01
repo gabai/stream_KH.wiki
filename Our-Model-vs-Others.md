@@ -2,7 +2,7 @@
 To validate our model we had to modify parameters constantly following the best literature, clinician feedback and most recently using local cases. 
 
 |Model|Date|Group|Method|Source|
-|---|---|---|---|
+|---|---|---|---|---|
 |Cuomo's|4/1/20|McKinsey|Unknown (Appears like SEIR)|Not Published|
 |White House|3/31/20|Unknown|Unknown, IHME|Not Published|
 |IHME|3/26/20|IHME|Mixed Effect Linear Model|https://covid19.healthdata.org/projections|
