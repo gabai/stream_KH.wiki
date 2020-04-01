@@ -28,6 +28,7 @@ Some models have also updated to include mitigation interventions (UPenn).
 
 As of 3/31/20, these are the parameters in our model:
 * Doubling time: 2 days. We observed a doubling time of 2 days for the first 15 days and we are now seeing a transition to a doubling time of 3 days.
+
 |Parameter|Current Value|Other Reported Values|Source|
 |---|---|---|---|
 |Western New York Population|1.5 Million|---|---|
@@ -35,7 +36,7 @@ As of 3/31/20, these are the parameters in our model:
 |Hospitalization to ICU (Rate)|4%|---|---|
 |Overall Hospitalization Rate|14%|4.4% (UK), 13% (New York City)|http://dx.doi.org/10.2139/ssrn.3560688 |
 
-|Social Distancing|
+Social Distancing
 ** 0%: First two weeks from first case in NY State. 
 ** 10%: Third week 
 
