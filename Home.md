@@ -15,8 +15,12 @@ Closer to home, population density plays a big role in how disease is transmitte
 Here we present an analysis of different disease models initially evaluated and that are being presented by government officials. We also present a modified version of the SEIR models to include a step-wise approach to social distancing and fatality cases. We believe that our model presents a close approximation to the reality of the COVID-19 pandemic. 
 
 # Our Model
-We started by analyzing different disease models that were proactively created by individuals or different institutions. We first explored the model by Penn Medicine (https://penn-chime.phl.io/) which used a SIR model to estimate admissions and hospital census for inpatient, icu and ventilated patients. This was a great start as it provided an interactive way to modify the parameters based on your population and mitigation efforts. Great work by the Predictive Healthcare Team at UPenn. 
+We started by analyzing different disease models that were proactively created by individuals and different institutions. We first explored the model by Penn Medicine (https://penn-chime.phl.io/) which used a SIR model to estimate admissions and hospital census for inpatient, icu and ventilated patients. This was a great start as it provided an interactive way to modify the parameters based on your population and mitigation efforts. Great work by the Predictive Healthcare Team at UPenn. Similarly, we reviewed a disease model created by Gabriel Goh at UC Davis (https://gabgoh.github.io/COVID/index.html) that utilized the SEIR model, first discovered through Tomas Pueyo's great article (https://medium.com/@tomaspueyo/coronavirus-the-hammer-and-the-dance-be9337092b56). 
 
-Even wi 
+Even with these disease modeling tools, some of the numbers did not make clinical or mathematical sense, for example: getting 5K admission per day in a small city was unlikely, and the models did not match timelines observed in other countries. We are not saying the the models are wrong, like I mentioned, the models are dynamic and change depending on the parameters imputed, our city and your city will have different social distancing and different ICU rates. 
+
+So what did we do, we combined the best of both and created a model that best fit our region. We used the user-friendly user interphase distributed by the PHT team at UPenn and modified the SIR model back to a SEIR. We consider that the **Exposed** population have an important role in disease transmission as well as the incubation period, as this extends the curve to a more realistic scenario. After creating the SEIR model, we estimated the different parameters based on literature that was coming out from China, South Korea and Europe. As of 3/31/20, these are the parameters in our model:
+
+
 
 # Comparing Models
