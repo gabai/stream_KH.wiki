@@ -19,8 +19,25 @@ We started by analyzing different disease models that were proactively created b
 
 Even with these disease modeling tools, some of the numbers did not make clinical or mathematical sense, for example: getting 5K admission per day in a small city was unlikely, and the models did not match timelines observed in other countries. We are not saying the the models are wrong, like I mentioned, the models are dynamic and change depending on the parameters imputed, our city and your city will have different social distancing and different ICU rates. 
 
-So what did we do, we combined the best of both and created a model that best fit our region. We used the user-friendly user interphase distributed by the PHT team at UPenn and modified the SIR model back to a SEIR. We consider that the **Exposed** population have an important role in disease transmission as well as the incubation period, as this extends the curve to a more realistic scenario. After creating the SEIR model, we estimated the different parameters based on literature that was coming out from China, South Korea and Europe. As of 3/31/20, these are the parameters in our model:
+So what did we do, we combined the best of both and created a model that best fits our region. We used the user-friendly user interphase distributed by the PHT team at UPenn and modified the SIR model back to a SEIR model. We consider that the **Exposed** population have an important role in disease transmission as does the incubation period, this extends the curve to a more realistic scenario. After creating the SEIR model, we estimated the different parameters based on literature that was coming out from China, South Korea and Europe. More recently we've been updating our parameters from new information from the UK and the US. 
 
+The first COVID-19 case in New York State was reported on March 1st and three cases were reported in Erie County, NY on March 16th. New York State was aggressive with state wide interventions such as closing educational facilities on March 18th, closing non-essential services on March 20th and issuing a stay at home order on March 22nd. 
+
+We further modified our disease model to include a beta decay at different time points of the disease curve. This step-wise approach of social distancing was not included in most disease models and did not represent the expected change in the disease curve. Either a model showed the overall curve with some effect of social distancing or none at all. See below for social distancing parameters. 
+Some models have also updated to include mitigation interventions (UPenn).
+
+As of 3/31/20, these are the parameters in our model:
+* Doubling time: 2 days. We observed a doubling time of 2 days for the first 15 days and we are now seeing a transition to a doubling time of 3 days.
+|Parameter|Current Value|Other Reported Values|Source|
+|---|---|---|---|
+|Western New York Population|1.5 Million|---|---|
+|Hospitalization to Inpatient (Rate)|10%|---|---|
+|Hospitalization to ICU (Rate)|4%|---|---|
+|Overall Hospitalization Rate|14%|4.4% (UK), 13% (New York City)|http://dx.doi.org/10.2139/ssrn.3560688 |
+
+|Social Distancing|
+** 0%: First two weeks from first case in NY State. 
+** 10%: Third week 
 
 
 # Comparing Models
