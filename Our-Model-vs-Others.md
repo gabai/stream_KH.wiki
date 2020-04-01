@@ -1,8 +1,19 @@
 # Model Validation
 To validate our model we had to modify parameters constantly following the best literature, clinician feedback and most recently using local cases. 
 
-|Model|Date|Group|Method|Peak Days|Peak Cases|Peak Admissions|Peak Census|Source|
-|---|---|---|---|---|---|---|---|---|
+|Model|Date|Group|Method|Source|
+|---|---|---|---|
+|Cuomo's|4/1/20|McKinsey|Unknown (Appears like SEIR)|Not Published|
+|White House|3/31/20|Unknown|Unknown, IHME|Not Published|
+|IHME|3/26/20|IHME|Mixed Effect Linear Model|https://covid19.healthdata.org/projections|
+|CHIME|3/17/20|UPenn Predictive Healthcare Team|SIR Model|https://penn-chime.phl.io/|
+|Gabriel Goh|3/21/20|N/A|SEIR Model|https://gabgoh.github.io/COVID/index.html|
+|Our Model|3/22/20|UB Clinical Informatics|SEIR with adjusted R0|https://khcovid19.herokuapp.com/|
+
+Adjusting parameters to available models, we can observe the following differences:
+
+|Model|Peak Days|Peak Cases|Peak Admissions|Peak Census|
+
 
 ## Cuomo's Model (Mckinsey) 4/1/20 vs Our Model
 
