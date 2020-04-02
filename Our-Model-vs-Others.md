@@ -21,7 +21,7 @@ Adjusting our models parameters to available models, we can observe the followin
 |UPenn CHIME - SIR|---|---|---|---|---|---|
 |Gabriel Goh - SEIR|---|---|---|---|---|---|
 |Our Model - SEIR|---|---|---|---|---|---|
-|Our Model - Adjusted|---|---|---|---|---|---|
+|Our Model - Adjusted|May ~15|---|---|---|---|---|
 
 
 
