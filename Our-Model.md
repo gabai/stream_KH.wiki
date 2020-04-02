@@ -15,7 +15,7 @@ We further modified our disease model to include a beta decay at different time 
 
 $\frac_{ds}{dt}=-\rho_t\betaSI/N$
 
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+<img src="https://render.githubusercontent.com/render/math?math=\frac_{ds}{dt}=-\rho_t\betaSI/N">
 
 
 
