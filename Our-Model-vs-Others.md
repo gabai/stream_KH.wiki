@@ -10,13 +10,14 @@ To validate our model we had to modify parameters constantly following the best 
 |Gabriel Goh|3/21/20|N/A|SEIR Model|https://gabgoh.github.io/COVID/index.html|
 |Our Model|3/22/20|UB Clinical Informatics|SEIR with adjusted R0|https://khcovid19.herokuapp.com/|
 
-Adjusting parameters to available models, we can observe the following differences:
+Adjusting our models parameters to available models, we can observe the following differences:
+* Of note, IHME used resources capacity.
 
-|Model|Peak Days|Peak Cases|Peak Admissions|Peak Census Inpatient|Peak Census ICU|Peak Ventilators|
-|---|---|---|---|---|---|---|
-|Cuomo's - McKinsey|April ~30|---|---|110,000 admissions|---|75,000 ventilators|
+|Model|Peak Days|Peak Cases|Peak Admissions|Peak Census Inpatient|Peak Census ICU|Peak Ventilators|Total Deaths|
+|---|---|---|---|---|---|---|---|
+|Cuomo's - McKinsey|April ~30|---|---|110,000 admissions|---|75,000 ventilators|---|
 |White House|---|---|---|---|---|---|
-|IHME - MELM|April ~15|---|---|---|---|---|
+|IHME - NYS|April ~10|---|---|75,000 beds|12,300 beds|9,800 ventilators|16,000|
 |UPenn CHIME - SIR|---|---|---|---|---|---|
 |Gabriel Goh - SEIR|---|---|---|---|---|---|
 |Our Model - SEIR|---|---|---|---|---|---|
@@ -38,3 +39,38 @@ The original model did not include social distancing. Later, the model included 
 ## Gabriel Goh Model vs Our Model
 Gabe's model uses the SEIR model as ours. Overall the distribution of appears to be similar when adjusting the parameters. We do see some differences that we incorporated to our model. Gabe's model only includes one intervention that would change R0-Rt. We included a step wise approach of social distancing based on observed community characteristics. 
 
+## Peak Admissions
+|Model|SEIR|SEIR R0|
+|---|---|---|
+|Cuomo's - McKinsey|---|---|---|
+|White House|---|---|---|
+|IHME - NYS||---|---|---|
+|UPenn CHIME - SIR|---|---|---|
+|Gabriel Goh - SEIR|---|---|---|
+
+## Peak Census - Inpatient
+|Model|SEIR|SEIR R0|
+|---|---|---|
+|Cuomo's - McKinsey|---|---|---|
+|White House|---|---|---|
+|IHME - NYS||---|---|---|
+|UPenn CHIME - SIR|---|---|---|
+|Gabriel Goh - SEIR|---|---|---|
+
+## Peak Census - ICU
+|Model|SEIR|SEIR R0|
+|---|---|---|
+|Cuomo's - McKinsey|---|---|---|
+|White House|---|---|---|
+|IHME - NYS||---|---|---|
+|UPenn CHIME - SIR|---|---|---|
+|Gabriel Goh - SEIR|---|---|---|
+
+## Peak Census - Ventilated
+|Model|SEIR|SEIR R0|
+|---|---|---|
+|Cuomo's - McKinsey|---|---|---|
+|White House|---|---|---|
+|IHME - NYS||---|---|---|
+|UPenn CHIME - SIR|---|---|---|
+|Gabriel Goh - SEIR|---|---|---|
