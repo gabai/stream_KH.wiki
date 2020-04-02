@@ -13,7 +13,7 @@ We further modified our disease model to include a beta decay at different time 
 
 # Model Specification:
 
-\\\frac_{ds}{dt}=-\rho_t\betaSI/N\
+$\frac_{ds}{dt}=-\rho_t\betaSI/N$
 
 
 
