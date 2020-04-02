@@ -12,7 +12,15 @@ To validate our model we had to modify parameters constantly following the best 
 
 Adjusting parameters to available models, we can observe the following differences:
 
-|Model|Peak Days|Peak Cases|Peak Admissions|Peak Census|
+|Model|Social Distancing|Peak Days|Peak Cases|Peak Admissions|Peak Census Inpatient|Peak Census ICU|Peak Ventilators|
+|Cuomo's/McKinsey|"Minimal"|60 days|---|---|110,000 admissions|---|---|75,000 ventilators|
+|White House|
+|IHME - MELM|
+|UPenn CHIME - SIR|
+|Gabriel Goh - SEIR|
+|Our Model - SEIR|
+|Our Model - Adjusted|
+
 
 
 ## Cuomo's Model (Mckinsey) 4/1/20 vs Our Model
