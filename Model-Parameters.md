@@ -6,7 +6,7 @@ As of 3/31/20, these are the parameters in our model:
 |Doubling time|4 days|5 days (UK, US)|http://dx.doi.org/10.2139/ssrn.3560688|
 |Hospitalization to Inpatient (Rate)|3%|15% (China), |---|
 |Hospitalization to ICU (Rate)|4%|---|---|
-|Overall Hospitalization Rate|10%|4.4% (UK), 13% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, https://www.eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php|
+|Overall Hospitalization Rate|10%|4.4% (UK), 21% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, https://www.eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php, https://www1.nyc.gov/assets/doh/downloads/pdf/imm/covid-19-daily-data-summary-hospitalizations-04042020-1.pdf|
 |Ventilator Rate|2%|---|---|
 |Average Inpatient Length of Stay (LOS)|10 days|10 days|http://dx.doi.org/10.2139/ssrn.3560688|
 |Average ICU Length of Stay (LOS)|7 days|---|---|
@@ -14,8 +14,8 @@ As of 3/31/20, these are the parameters in our model:
 |---|---|---|---|
 Social Distancing
 |First and Second week|0%|---|---|
-|Third week|10%|---|---|
-|Forth week+|30%|---|---|
+|Third week|15%|15% school closure|DOI:https://doi.org/10.1016/S2468-2667(20)30082-7|
+|Forth week+|40%|30-40%|https://www.gstatic.com/covid19/mobility/2020-03-29_US_New_York_Mobility_Report_en.pdf|
 |---|---|---|---|
 |Community Attack Rate|40%|---|---|
 |Overall Fatality Rate|0.5%|0.3-6.4% (age based)|https://doi.org/10.1016/S1473-3099(20)30243-7, doi:10.1001/jama.2020.2648, DOI: http://dx.doi.org/10.15585/mmwr.mm6912e2|
