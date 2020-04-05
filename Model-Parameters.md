@@ -6,7 +6,7 @@ As of 3/31/20, these are the parameters in our model:
 |Doubling time|4 days|5 days (UK, US)|http://dx.doi.org/10.2139/ssrn.3560688|
 |Hospitalization to Inpatient (Rate)|3%|15% (China), |---|
 |Hospitalization to ICU (Rate)|4%|---|---|
-|Overall Hospitalization Rate|14%|4.4% (UK), 13% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php|
+|Overall Hospitalization Rate|10%|4.4% (UK), 13% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, https://www.eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php|
 |Ventilator Rate|2%|---|---|
 |Average Inpatient Length of Stay (LOS)|10 days|10 days|http://dx.doi.org/10.2139/ssrn.3560688|
 |Average ICU Length of Stay (LOS)|7 days|---|---|
