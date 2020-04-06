@@ -17,7 +17,9 @@ Social Distancing
 |Third week|15%|15% school closure|DOI:https://doi.org/10.1016/S2468-2667(20)30082-7|
 |Forth week+|40%|30-40%|https://www.gstatic.com/covid19/mobility/2020-03-29_US_New_York_Mobility_Report_en.pdf|
 |---|---|---|---|
-|Community Attack Rate|40%|50-80%|---|
+|Community Attack Rate|40%|50-80%|Estimates of the severity of coronavirus disease 2019: a model-based analysis
+Verity, Robert et al.
+The Lancet Infectious Diseases, Volume 0, Issue 0|
 |Overall Fatality Rate|0.5%|0.3-6.4% (age based)|https://doi.org/10.1016/S1473-3099(20)30243-7, doi:10.1001/jama.2020.2648, DOI: http://dx.doi.org/10.15585/mmwr.mm6912e2|
 |Hospitalized Fatality Rate|4%|---|---|
 |R0|2.4|---|DOI: 10.1056/NEJMoa2001316 ,https://www.ecdc.europa.eu/en/coronavirus|
