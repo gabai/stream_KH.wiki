@@ -28,4 +28,4 @@ The Lancet Infectious Diseases, Volume 0, Issue 0|
 |Recovery Time (Mild Case)|11 days|---|---|
 |Days from Infection to Death|17.8 days|---|https://doi.org/10.1016/S1473-3099(20)30243-7|
 |Days from Infection to admit/incubation|5 days|---|---|
-|Infectious period|6 days|---|---|
+|Infectious period|6 days|---|DOI: 10.1056/NEJMoa2001316|
