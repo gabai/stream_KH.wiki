@@ -4,7 +4,7 @@ As of 3/31/20, these are the parameters in our model:
 |---|---|---|---|
 |Western New York Population|1.5 Million|---|https://esd.ny.gov/regionaloverviews/westernny/insideregion.html|
 |Doubling time|4 days|5 days (UK, US)|http://dx.doi.org/10.2139/ssrn.3560688|
-|Hospitalization to Inpatient (Rate)|3%|15% (China), |---|
+|Hospitalization to Inpatient (Rate)|3%|15% (China)|DOI:https://doi.org/10.1016/S0140-6736(20)30183-5|
 |Hospitalization to ICU (Rate)|4%|China 7-26%, Italy 5-12%| DOI: 10.1001/jama.2020.1585, DOI: 10.1056/NEJMoa2002032, DOI: 10.1001/jama.2020.4344, doi:10.1001/jama.2020.4031, doi:10.1001/jama.2020.2648|
 |Overall Hospitalization Rate|10%|4.4% (UK), 21% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, https://www.eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php, https://www1.nyc.gov/assets/doh/downloads/pdf/imm/covid-19-daily-data-summary-hospitalizations-04042020-1.pdf|
 |Ventilator Rate|2%|12% china |doi:10.1001/jama.2020.1585|
@@ -25,5 +25,5 @@ Social Distancing
 |Incubation Period|5.8 days|China 4.0 days |DOI: 10.1056/NEJMoa2002032|
 |Recovery Time (Mild Case)|11 days|---|---|
 |Days from Infection to Death|17.8 days|---|https://doi.org/10.1016/S1473-3099(20)30243-7|
-|Days from Infection to admit/incubation|5 days|---|---|
+|Days from Infection to admit/incubation|5 days|---|DOI:https://doi.org/10.1016/S0140-6736(20)30183-5|
 |Infectious period|6 days|---|DOI: 10.1056/NEJMoa2001316|
