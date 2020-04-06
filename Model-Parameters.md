@@ -21,7 +21,7 @@ Social Distancing
 |Overall Fatality Rate|0.5%|0.3-6.4% (age based)|https://doi.org/10.1016/S1473-3099(20)30243-7, doi:10.1001/jama.2020.2648, DOI: http://dx.doi.org/10.15585/mmwr.mm6912e2|
 |Hospitalized Fatality Rate|4%|1.8–3.4%|DOI:https://doi.org/10.1016/S1473-3099(20)30244-9, https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e2.htm#T1_down|
 |R0|2.4|---|DOI: 10.1056/NEJMoa2001316 ,https://www.ecdc.europa.eu/en/coronavirus|
-|Infectious Period|2.9 days|---|---|
+|Infectious Period|2.9 days|7-14 days|https://www.ecdc.europa.eu/sites/default/files/documents/COVID-19-Discharge-criteria.pdf|
 |Incubation Period|5.8 days|China 4.0 days |DOI: 10.1056/NEJMoa2002032|
 |Recovery Time (Mild Case)|11 days|---|---|
 |Days from Infection to Death|17.8 days|---|https://doi.org/10.1016/S1473-3099(20)30243-7|
