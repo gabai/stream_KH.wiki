@@ -2,10 +2,10 @@ As of 3/31/20, these are the parameters in our model:
 
 |Parameter|Current Value|Other Reported Values|Source|
 |---|---|---|---|
-|Western New York Population|1.5 Million|---|---|
+|Western New York Population|1.5 Million|---|https://esd.ny.gov/regionaloverviews/westernny/insideregion.html|
 |Doubling time|4 days|5 days (UK, US)|http://dx.doi.org/10.2139/ssrn.3560688|
 |Hospitalization to Inpatient (Rate)|3%|15% (China), |---|
-|Hospitalization to ICU (Rate)|4% |4-12%| DOI: 10.1001/jama.2020.4344|
+|Hospitalization to ICU (Rate)|4%|China 7-26%, Italy 5-12%| DOI: 10.1001/jama.2020.1585, DOI: 10.1056/NEJMoa2002032, DOI: 10.1001/jama.2020.4344|
 |Overall Hospitalization Rate|10%|4.4% (UK), 21% (NY City), 10% (Italy), 11.8-18.4% (Age)|http://dx.doi.org/10.2139/ssrn.3560688, https://www.eurekalert.org/pub_releases/2020-03/tl-pss_1033020.php, https://www1.nyc.gov/assets/doh/downloads/pdf/imm/covid-19-daily-data-summary-hospitalizations-04042020-1.pdf|
 |Ventilator Rate|2%|12% china |doi:10.1001/jama.2020.1585|
 |Average Inpatient Length of Stay (LOS)|10 days|10 days|http://dx.doi.org/10.2139/ssrn.3560688, DOI:https://doi.org/10.1016/S0140-6736(20)30566-3|
