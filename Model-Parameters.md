@@ -23,7 +23,7 @@ Social Distancing
 |R0|2.4|---|DOI: 10.1056/NEJMoa2001316 ,https://www.ecdc.europa.eu/en/coronavirus|
 |Infectious Period|2.9 days|7-14 days|https://www.ecdc.europa.eu/sites/default/files/documents/COVID-19-Discharge-criteria.pdf|
 |Incubation Period|5.8 days|China 4.0 days |DOI: 10.1056/NEJMoa2002032|
-|Recovery Time (Mild Case)|11 days|---|---|
+|Recovery Time (Mild Case)|11 days|24.7 days|https://doi.org/10.1016/S1473-3099(20)30243-7|
 |Days from Infection to Death|17.8 days|---|https://doi.org/10.1016/S1473-3099(20)30243-7|
 |Days from Infection to admit/incubation|5 days|---|DOI:https://doi.org/10.1016/S0140-6736(20)30183-5|
 |Infectious period|6 days|---|DOI: 10.1056/NEJMoa2001316|
